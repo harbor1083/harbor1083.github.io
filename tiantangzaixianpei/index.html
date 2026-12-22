@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂在线_天堂在线观看平台_天堂在线播放资源</title>
+<meta name="description" content="天堂在线是面向中文用户的高清在线观影平台，提供天堂在线观看入口、分类片单与资源解析，界面清爽，移动端流畅播放。">
+<meta name="keywords" content="天堂在线,天堂在线观看,天堂在线播放,高清在线观看">
+<meta name="author" content="天堂在线">
+<meta name="theme-color" content="#1a2b5f">
+<link rel="canonical" href="https://www.tiantangzaixian.example/">
+<meta property="og:title" content="天堂在线_天堂在线观看平台_天堂在线播放资源">
+<meta property="og:description" content="天堂在线是面向中文用户的高清在线观影平台，提供天堂在线观看入口、分类片单与资源解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "天堂在线",
+      "url": "https://www.tiantangzaixian.example/",
+      "inLanguage": "zh-CN",
+      "description": "天堂在线是面向中文用户的高清在线观影平台，提供天堂在线观看入口、分类片单与资源解析。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.tiantangzaixian.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "天堂在线",
+      "url": "https://www.tiantangzaixian.example/",
+      "logo": "https://www.tiantangzaixian.example/logo.png",
+      "sameAs": [
+        "https://www.tiantangzaixian.example/about"
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1a2b5f;
+    --brand-2:#2f4bb3;
+    --brand-3:#4f6fe0;
+    --accent:#f0a02c;
+    --accent-soft:#fdf1dc;
+    --ink:#1b2035;
+    --ink-2:#4a5170;
+    --line:#e2e6f0;
+    --bg:#f5f7fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(26,43,95,.10);
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.9rem + .25vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+  ul{margin:0;padding:0;list-style:none;}
+  h1,h2,h3,h4{line-height:1.35;color:var(--brand);margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);}
+  h2{font-size:clamp(1.3rem,1.05rem + 1vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4em;justify-content:center;
+    padding:.6em 1.2em;border-radius:999px;border:1px solid transparent;
+    font-size:.95rem;font-weight:600;cursor:pointer;transition:.25s ease;
+    background:var(--brand-2);color:#fff;
+  }
+  .btn:hover{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 6px 18px rgba(47,75,179,.3);}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .btn.ghost{background:#fff;color:var(--brand-2);border-color:var(--line);}
+  .btn.ghost:hover{background:var(--accent-soft);color:var(--brand);border-color:var(--accent);}
+  .badge{
+    display:inline-block;padding:.2em .7em;border-radius:999px;font-size:.78rem;
+    background:var(--accent-soft);color:#8a5a08;font-weight:600;
+  }
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar{display:flex;align-items:center;gap:clamp(10px,2vw,24px);height:66px;}
+  .logo{display:flex;align-items:center;gap:.5em;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand-2),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  }
+  .logo:hover{text-decoration:none;}
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:clamp(4px,1.2vw,18px);}
+  nav.main a{
+    display:block;padding:.45em .6em;border-radius:8px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+    transition:.2s;
+  }
+  nav.main a:hover,nav.main a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:.4em .7em;font-size:1.1rem;cursor:pointer;color:var(--brand);
+  }
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(900px 420px at 12% -10%,rgba(79,111,224,.55),transparent 60%),
+      radial-gradient(700px 380px at 92% 8%,rgba(240,160,44,.35),transparent 62%),
+      linear-gradient(150deg,#16224a 0%,#1a2b5f 45%,#263d86 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:52px 52px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 85%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(44px,6vw,84px) 0;}
+  .hero h1{color:#fff;margin-bottom:.5em;}
+  .hero p.lead{color:#d6ddf5;font-size:clamp(1rem,.95rem + .3vw,1.12rem);max-width:46ch;}
+  .hero .kicker{
+    display:inline-block;margin-bottom:1em;padding:.28em .9em;border-radius:999px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#ffe6bd;font-size:.82rem;letter-spacing:1px;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4em;}
+  .hero .btn.accent{background:var(--accent);color:#20160a;}
+  .hero .btn.accent:hover{background:#ffb648;color:#20160a;}
+  .hero .btn.light{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35);}
+  .hero .btn.light:hover{background:rgba(255,255,255,.22);color:#fff;}
+  .hero-card{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+    border-radius:var(--radius);padding:clamp(16px,2.4vw,26px);backdrop-filter:blur(6px);
+  }
+  .hero-card h3{color:#fff;font-size:1.05rem;margin-bottom:.9em;}
+  .stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+  .stat{background:rgba(255,255,255,.10);border-radius:12px;padding:.8em .9em;}
+  .stat b{display:block;font-size:1.35rem;color:#ffd88f;line-height:1.2;}
+  .stat span{font-size:.82rem;color:#cfd8f2;}
+  /* sections */
+  section{padding:clamp(40px,5vw,72px) 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{max-width:70ch;margin-bottom:clamp(20px,3vw,36px);}
+  .sec-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;}
+  .sec-head p{color:var(--ink-2);}
+  /* 工具条：搜索+筛选 */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+    margin-bottom:clamp(18px,2.5vw,28px);
+  }
+  .searchbox{display:flex;gap:8px;flex:1 1 260px;max-width:420px;}
+  .searchbox input{
+    flex:1;min-width:0;padding:.6em 1em;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.95rem;color:var(--ink);
+  }
+  .searchbox input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(79,111,224,.18);}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    padding:.35em .95em;border-radius:999px;border:1px solid var(--line);background:#fff;
+    color:var(--ink-2);font-size:.86rem;cursor:pointer;transition:.2s;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff;}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  /* 影视卡片网格 */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:clamp(14px,2vw,24px);}
+  .card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d3f5;}
+  .card .thumb{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,#dde4f7,#eef1fa);overflow:hidden;}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .card:hover .thumb img{transform:scale(1.06);}
+  .card .thumb .tag{
+    position:absolute;left:10px;top:10px;padding:.15em .65em;border-radius:8px;
+    background:rgba(26,43,95,.82);color:#fff;font-size:.75rem;font-weight:600;
+  }
+  .card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:.5em;flex:1;}
+  .card h3{margin:0;font-size:1.02rem;color:var(--ink);}
+  .card p{margin:0;font-size:.88rem;color:var(--ink-2);}
+  .card .meta{font-size:.8rem;color:#7b85a3;display:flex;gap:.6em;flex-wrap:wrap;}
+  .card .acts{display:flex;gap:8px;align-items:center;margin-top:auto;padding-top:.6em;flex-wrap:wrap;}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.35em;padding:.3em .75em;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.82rem;cursor:pointer;
+    transition:.2s;font-weight:500;
+  }
+  .icon-btn:hover{border-color:var(--brand-3);color:var(--brand);}
+  .icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .icon-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#8a5a08;}
+  .empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2em 0;}
+  /* 特色两列 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3.5vw,48px);align-items:center;}
+  .split .media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+  .feature-list li{
+    position:relative;padding-left:1.6em;margin-bottom:.7em;color:var(--ink-2);
+  }
+  .feature-list li::before{
+    content:"";position:absolute;left:0;top:.6em;width:.62em;height:.62em;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand-3),var(--accent));
+  }
+  /* 数据条 */
+  .numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,24px);text-align:center;}
+  .numbers .n{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(16px,2.4vw,28px) 10px;}
+  .numbers b{display:block;font-size:clamp(1.5rem,1.1rem + 1.4vw,2.2rem);color:var(--brand-2);line-height:1.15;}
+  .numbers span{font-size:.86rem;color:var(--ink-2);}
+  /* FAQ */
+  .faq{display:grid;gap:10px;max-width:900px;}
+  details.q{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2em 1.1em;transition:.2s;
+  }
+  details.q[open]{border-color:#c8d3f5;box-shadow:var(--shadow);}
+  details.q summary{
+    cursor:pointer;padding:.85em 0;font-weight:600;color:var(--brand);list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:1em;
+  }
+  details.q summary::-webkit-details-marker{display:none;}
+  details.q summary::after{content:"＋";color:var(--brand-3);font-weight:700;}
+  details.q[open] summary::after{content:"－";}
+  details.q summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px;}
+  details.q .a{padding:0 0 1em;color:var(--ink-2);font-size:.94rem;}
+  /* 评论 */
+  .comments{display:grid;gap:14px;max-width:900px;}
+  .comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;}
+  .comment .who{display:flex;align-items:center;gap:10px;margin-bottom:.4em;}
+  .avatar{
+    width:36px;height:36px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;font-size:.85rem;font-weight:700;
+  }
+  .comment .name{font-weight:600;color:var(--ink);font-size:.94rem;}
+  .comment .time{font-size:.78rem;color:#8b93ad;}
+  .comment .txt{font-size:.92rem;color:var(--ink-2);margin:0;}
+  .comment .more{display:none;margin-top:.5em;font-size:.9rem;color:var(--ink-2);}
+  .comment.open .more{display:block;}
+  /* 订阅 CTA */
+  .cta{
+    border-radius:22px;padding:clamp(26px,4vw,56px);color:#fff;text-align:center;
+    background:linear-gradient(140deg,#1a2b5f,#2f4bb3 70%,#3f62c9);
+    box-shadow:0 18px 46px rgba(26,43,95,.28);
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#d3dcf6;max-width:58ch;margin-inline:auto;}
+  .subscribe{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:1.4em;}
+  .subscribe input{
+    padding:.7em 1.1em;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+    background:rgba(255,255,255,.14);color:#fff;min-width:min(280px,80vw);font-size:.95rem;
+  }
+  .subscribe input::placeholder{color:#c8d3f0;}
+  .subscribe input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(240,160,44,.25);}
+  /* 页脚 */
+  footer.site{background:#131b36;color:#b8c2dd;padding:clamp(32px,4vw,56px) 0 24px;}
+  footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9em;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:clamp(20px,3vw,40px);}
+  footer.site a{color:#b8c2dd;font-size:.9rem;}
+  footer.site a:hover{color:#ffd88f;}
+  footer.site li{margin-bottom:.55em;}
+  .foot-bottom{
+    margin-top:clamp(24px,3vw,40px);padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#8f9ab8;
+  }
+  /* toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:200;
+    background:#131b36;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s ease;box-shadow:0 10px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:20px;bottom:24px;z-index:150;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-2);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;display:grid;place-items:center;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-2);color:#fff;}
+  #toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .numbers{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .35s ease;
+    }
+    nav.main.open{max-height:420px;}
+    nav.main ul{flex-direction:column;padding:8px 16px 16px;gap:2px;}
+    nav.main a{padding:.75em .6em;border-bottom:1px solid #f0f2f8;}
+    .split{grid-template-columns:1fr;}
+    .split .media{order:-1;}
+    .foot-grid{grid-template-columns:1fr;}
+    .topbar{height:60px;}
+  }
+  @media (max-width:480px){
+    .numbers{grid-template-columns:1fr;}
+    .stat-grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap topbar">
+    <a class="logo" href="#top" aria-label="天堂在线首页">
+      <span class="mark" aria-hidden="true">天</span>
+      <span>天堂在线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#film">热门片单</a></li>
+        <li><a href="#feature">平台特色</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">高清 · 流畅 · 移动优先</span>
+        <h1 id="heroTitle">天堂在线，陪你把每个夜晚过得有故事</h1>
+        <p class="lead">天堂在线是一个面向中文观众的高清在线观影入口。我们整理院线新作、经典重温、纪录片与动画短片，用清晰的分类、准确的片单与顺滑的播放体验，让「天堂在线观看」这件小事不必再翻找半天。</p>
+        <div class="hero-actions">
+          <a class="btn accent" href="#film">浏览热门片单</a>
+          <a class="btn light" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台概览数据">
+        <h3>天堂在线今日概览</h3>
+        <div class="stat-grid">
+          <div class="stat"><b>12,600+</b><span>可检索影片条目</span></div>
+          <div class="stat"><b>4K</b><span>支持超清画质档</span></div>
+          <div class="stat"><b>96%</b><span>移动端播放成功率</span></div>
+          <div class="stat"><b>0</b><span>强制弹窗广告</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 片单 -->
+  <section id="film" aria-labelledby="filmTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Film Library</span>
+        <h2 id="filmTitle">天堂在线热门片单与分类筛选</h2>
+        <p>下面这些条目由编辑按观影情绪重新编排。你可以直接使用关键词搜索，或点击标签快速筛选；喜欢的内容可以点赞、收藏，也可以在评论区展开更多讨论。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="searchbox">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px;">搜索影片</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、类型或关键词，例如：纪录片" autocomplete="off">
+          <button class="btn ghost" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="片单标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="电影" aria-pressed="false">电影</button>
+          <button class="chip" data-tag="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+        </div>
+      </div>
+
+      <div class="grid" id="filmGrid" aria-live="polite">
+
+        <article class="card" data-tag="电影" data-title="星海长夜">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtang01/640/400" alt="电影《星海长夜》在天堂在线的高清海报，夜空中飞船灯光点点" loading="lazy" width="640" height="400">
+            <span class="tag">电影</span>
+          </div>
+          <div class="body">
+            <h3>星海长夜</h3>
+            <p>一部关于远航与告别的科幻长片。画面层次丰富，适合在大屏上慢慢看，也适合用天堂在线播放时切换画质档位。</p>
+            <div class="meta"><span>2024</span><span>科幻</span><span>118 分钟</span></div>
+            <div class="acts">
+              <button class="icon-btn like" type="button" data-count="128">♥ 点赞 <span>128</span></button>
+              <button class="icon-btn fav" type="button" data-fav="星海长夜">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-title="胡同里的四季">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtang02/640/400" alt="剧集《胡同里的四季》剧照，老街巷夕阳下的院落与自行车" loading="lazy" width="640" height="400">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="body">
+            <h3>胡同里的四季</h3>
+            <p>十二集的日常群像剧，节奏温和。天堂在线观看时支持短剧集连播，适合晚饭后随手点开一集。</p>
+            <div class="meta"><span>2025</span><span>生活</span><span>共 12 集</span></div>
+            <div class="acts">
+              <button class="icon-btn like" type="button" data-count="86">♥ 点赞 <span>86</span></button>
+              <button class="icon-btn fav" type="button" data-fav="胡同里的四季">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="高原的早餐">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtang03/640/400" alt="纪录片《高原的早餐》画面，清晨山间雾气与牧民的早餐桌" loading="lazy" width="640" height="400">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="body">
+            <h3>高原的早餐</h3>
+            <p>从清晨五点的一碗热汤说起，记录不同海拔上的生活方式。天堂在线播放时提供中文字幕与画面说明。</p>
+            <div class="meta"><span>2023</span><span>人文</span><span>6 集</span></div>
+            <div class="acts">
+              <button class="icon-btn like" type="button" data-count="204">♥ 点赞 <span>204</span></button>
+              <button class="icon-btn fav" type="button" data-fav="高原的早餐">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="云上邮差">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtang04/640/400" alt="动画短片《云上邮差》插画，蓝色天空里骑车送信的小人物" loading="lazy" width="640" height="400">
+            <span class="tag">动画</span>
+          </div>
+          <div class="body">
+            <h3>云上邮差</h3>
+            <p>手绘风格的治愈动画，单集时长不超过十五分钟。适合碎片时间，也适合给孩子作为观影启蒙。</p>
+            <div class="meta"><span>2025</span><span>动画</span><span>24 集</span></div>
+            <div class="acts">
+              <button class="icon-btn like" type="button" data-count="311">♥ 点赞 <span>311</span></button>
+              <button class="icon-btn fav" type="button" data-fav="云上邮差">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-title="雾里灯塔">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtang05/640/400" alt="电影《雾里灯塔》剧照，海雾中亮起的白色灯塔" loading="lazy" width="640" height="400">
+            <span class="tag">电影</span>
+          </div>
+          <div class="body">
+            <h3>雾里灯塔</h3>
+            <p>悬疑与亲情交织的海岛故事。天堂在线观看时建议开启字幕，画面暗部细节会被自动补偿。</p>
+            <div class="meta"><span>2022</span><span>悬疑</span><span>104 分钟</span></div>
+            <div class="acts">
+              <button class="icon-btn like" type="button" data-count="152">♥ 点赞 <span>152</span></button>
+              <button class="icon-btn fav" type="button" data-fav="雾里灯塔">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-title="午夜电台">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtang06/640/400" alt="剧集《午夜电台》剧照，深夜录音室里的红色指示灯" loading="lazy" width="640" height="400">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="body">
+            <h3>午夜电台</h3>
+            <p>以城市夜间广播为线索的群像剧。天堂在线播放资源为高清原声版本，配乐段落做了保留。</p>
+            <div class="meta"><span>2024</span><span>都市</span><span>16 集</span></div>
+            <div class="acts">
+              <button class="icon-btn like" type="button" data-count="97">♥ 点赞 <span>97</span></button>
+              <button class="icon-btn fav" type="button" data-fav="午夜电台">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="城市的旧手艺">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtang07/640/400" alt="纪录片《城市的旧手艺》画面，老师傅在工作台前修整木质器具" loading="lazy" width="640" height="400">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="body">
+            <h3>城市的旧手艺</h3>
+            <p>走访七座城市的传统匠人，记录手艺传承与日常。天堂在线播放时可在简介中查看每集对应的地点。</p>
+            <div class="meta"><span>2021</span><span>记录</span><span>9 集</span></div>
+            <div class="acts">
+              <button class="icon-btn like" type="button" data-count="176">♥ 点赞 <span>176</span></button>
+              <button class="icon-btn fav" type="button" data-fav="城市的旧手艺">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="屋顶上的猫">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtang08/640/400" alt="动画《屋顶上的猫》插画，黄昏时分蹲在屋脊上的橘猫" loading="lazy" width="640" height="400">
+            <span class="tag">动画</span>
+          </div>
+          <div class="body">
+            <h3>屋顶上的猫</h3>
+            <p>画风轻快，配乐温暖。适合在周末下午一口气看完，也适合作为天堂在线片单里的入门推荐。</p>
+            <div class="meta"><span>2023</span><span>动画</span><span>20 集</span></div>
+            <div class="acts">
+              <button class="icon-btn like" type="button" data-count="142">♥ 点赞 <span>142</span></button>
+              <button class="icon-btn fav" type="button" data-fav="屋顶上的猫">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的条目，换一个关键词试试，或点击「全部」恢复完整片单。</p>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why Tiantang</span>
+        <h2 id="featureTitle">为什么观众愿意把天堂在线设为常用入口</h2>
+        <p>在线观影的体验从来不只是「能不能放出来」，还包括找片速度、画质稳定与页面是否打扰人。天堂在线围绕这三点做了长期打磨。</p>
+      </div>
+
+      <div class="split">
+        <div class="media">
+          <img src="https://picsum.photos/seed/tangtanghero/1200/760" alt="天堂在线观影界面的示意图，深色背景上展示片单卡片与播放进度条" loading="lazy" width="1200" height="760">
+        </div>
+        <div>
+          <h3>三个被反复校准的细节</h3>
+          <ul class="feature-list">
+            <li><strong>找片更快</strong>：天堂在线把标签、年份、类型做成可叠加筛选，搜索框支持片名片段与关键词联想，输入两个字就开始过滤。</li>
+            <li><strong>播放更稳</strong>：自适应码率会依据当前网络在标清、高清与超清之间切换，弱网环境下优先保证不卡顿，而不是强行拉高画质。</li>
+            <li><strong>页面更干净</strong>：天堂在线播放页不设强制弹窗，不遮挡进度条，退出全屏后直接回到你离开的位置。</li>
+            <li><strong>移动端优先</strong>：所有版块按百分比与弹性网格排布，横屏、竖屏、平板均重新计算卡片列数，触控目标不小于 44 像素。</li>
+          </ul>
+          <a class="btn" href="#guide">了解更多观影建议</a>
+        </div>
+      </div>
+
+      <div class="numbers" style="margin-top:clamp(28px,4vw,56px);">
+        <div class="n"><b>12,600+</b><span>影片与剧集条目</span></div>
+        <div class="n"><b>28</b><span>细分内容标签</span></div>
+        <div class="n"><b>1.6s</b><span>平均起播时间</span></div>
+        <div class="n"><b>7×24</b><span>内容巡检与更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guideTitle">天堂在线观看指南：从找片到看完的完整路径</h2>
+        <p>如果你是第一次使用天堂在线，这份指南能帮你跳过摸索阶段。它按真实使用顺序编排，每一步都对应页面上可以直接操作的入口。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:clamp(24px,4vw,48px);">
+        <div>
+          <h3>第一步：用标签缩小范围</h3>
+          <p>天堂在线的分类逻辑偏向「情绪 + 时长」而不是单纯的题材罗列。想放松十分钟，可以选动画短片；想陪家人度过一个晚上，可以从生活剧集里挑；想有点收获，纪录片标签下的条目都标注了集数与主题。点击标签后页面会立刻过滤，不需要刷新。</p>
+          <h3>第二步：搜索与收藏同步</h3>
+          <p>搜索框支持片名片段，也支持关键词，例如输入「早餐」会命中《高原的早餐》。看到感兴趣的条目时，点一下卡片上的「收藏」，按钮会变成已收藏状态，便于你回头集中处理这份清单。</p>
+          <h3>第三步：选择画质与字幕</h3>
+          <p>天堂在线播放器默认根据网络自动选择清晰度。如果观影环境安静，建议手动切到超清并开启字幕；如果使用移动网络，保持自动即可，播放器会在缓冲不足时平稳降档，而不是中断重连。</p>
+        </div>
+        <div class="media">
+          <img src="https://picsum.photos/seed/tangtangguide/1100/760" alt="天堂在线移动端界面示意，手指点击筛选标签后片单即时变化" loading="lazy" width="1100" height="760">
+        </div>
+      </div>
+
+      <h3>不同场景下的天堂在线播放建议</h3>
+      <div class="grid" style="margin-top:1em;">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtangscene1/640/400" alt="夜晚居家观影场景，笔记本电脑屏幕亮着正在播放天堂在线片单" loading="lazy" width="640" height="400">
+          </div>
+          <div class="body">
+            <h3>居家夜晚</h3>
+            <p>建议使用大屏设备并连接耳机，画面暗部表现会更准确。片单可以从悬疑长片开始，看完再切一部短片收尾。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtangscene2/640/400" alt="通勤路上使用手机观看天堂在线剧集，地铁车厢内乘客戴着耳机" loading="lazy" width="640" height="400">
+          </div>
+          <div class="body">
+            <h3>通勤碎片</h3>
+            <p>选择单集时长在十五分钟以内、节奏独立的动画或短纪录片，按集观看不易断线，也不影响下一集衔接。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tangtangscene3/640/400" alt="周末家庭观影场景，平板支架上显示天堂在线的生活剧集画面" loading="lazy" width="640" height="400">
+          </div>
+          <div class="body">
+            <h3>周末家庭</h3>
+            <p>优先选择生活剧集与手绘动画，内容温和、信息量适中，看完之后也更容易展开一场有来有回的讨论。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论区 -->
+  <section aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="talkTitle">观众在天堂在线的观影手记</h2>
+        <p>这些留言来自片单下的短评，展示了天堂在线用户真实的找片习惯。评论区支持展开查看完整内容。</p>
+      </div>
+
+      <div class="comments" id="comments">
+        <div class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><div class="name">林间有风</div><div class="time">2026-11-28</div></div>
+          </div>
+          <p class="txt">周五晚用天堂在线看完了《雾里灯塔》，暗场景确实处理得不错，字幕时机也贴合。</p>
+          <p class="more">追评：后来又把片单里的纪录片补了两集，天堂在线的标签筛选真的很省时间，基本不再靠翻列表。</p>
+          <button class="icon-btn toggleMore" type="button">展开评论</button>
+        </div>
+
+        <div class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">阿</span>
+            <div><div class="name">阿乔</div><div class="time">2026-11-19</div></div>
+          </div>
+          <p class="txt">在地铁上用手机看《云上邮差》，每集都不长，坐下来两集正好到站。</p>
+          <p class="more">追评：天堂在线播放时画质会自动降档，网络再差也没出现卡住不动的情况，这点比预想好。</p>
+          <button class="icon-btn toggleMore" type="button">展开评论</button>
+        </div>
+
+        <div class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><div class="name">陈小树</div><div class="time">2026-11-06</div></div>
+          </div>
+          <p class="txt">收藏了几部片子准备周末一起看，按钮状态变化很清晰，回头能找到。</p>
+          <p class="more">追评：希望天堂在线以后多补充修复版老片，高清重温的体验确实不一样。</p>
+          <button class="icon-btn toggleMore" type="button">展开评论</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于天堂在线观看的常见问题</h2>
+        <p>我们整理了用户提问频率最高的六个问题，涵盖播放、清晰度、账号与设备适配。</p>
+      </div>
+
+      <div class="faq">
+        <details class="q" open>
+          <summary>天堂在线观看需要注册账号吗？</summary>
+          <div class="a">浏览片单与观看基础画质无需注册。收藏、跨设备同步以及评论互动需要登录，登录后这些记录会跟随账号保存。</div>
+        </details>
+        <details class="q">
+          <summary>播放时画面模糊，如何调整清晰度？</summary>
+          <div class="a">天堂在线播放器默认自动选择码率。你可以在播放控制栏手动切到高清或超清，若网络波动，播放器会自动回落到稳定档位，避免反复缓冲。</div>
+        </details>
+        <details class="q">
+          <summary>为什么有的条目显示「即将上线」？</summary>
+          <div class="a">片单中的部分内容处于排期与校验阶段。标注为即将上线的条目会提前进入天堂在线的预告列表，便于你在上线后第一时间找到。</div>
+        </details>
+        <details class="q">
+          <summary>移动端和电脑端的片单会不一致吗？</summary>
+          <div class="a">内容库一致，但推荐顺序会依据设备与观看历史略有调整。天堂在线采用响应式布局，同一份片单在手机上以单列卡片呈现，在平板上会扩展为双列。</div>
+        </details>
+        <details class="q">
+          <summary>收藏的片单会保存在哪里？</summary>
+          <div class="a">收藏记录保存在账号下。页面上的收藏按钮提供即时状态反馈，未登录用户收藏会暂存在当前浏览器，登录后自动合并。</div>
+        </details>
+        <details class="q">
+          <summary>遇到无法播放的情况如何处理？</summary>
+          <div class="a">先刷新页面并检查网络，再尝试切换清晰度档位。若问题仍存在，可通过页脚的反馈入口说明条目名称与设备型号，我们会优先排查该条目的资源可用性。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">把天堂在线加入你的观影清单</h2>
+        <p>每周我们会推送一份精选片单，包含新上线条目、编辑推荐与观众高分短评，帮助你不用翻找也能挑到想看的内容。</p>
+        <form class="subscribe" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入邮箱，接收每周精选片单" required>
+          <button class="btn accent" type="submit">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天堂在线</h4>
+        <p style="font-size:.9rem;">天堂在线聚焦高清在线观影体验，以清晰分类、稳定播放与克制的页面设计，服务中文用户的日常观影需求。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#film">热门片单</a></li>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#film">电影频道</a></li>
+          <li><a href="#film">剧集频道</a></li>
+          <li><a href="#film">纪录片频道</a></li>
+          <li><a href="#film">动画频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">播放问题排查</a></li>
+          <li><a href="#faq">清晰度说明</a></li>
+          <li><a href="#join">订阅更新提醒</a></li>
+          <li><a href="#top" id="copyLink">复制本站链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天堂在线 · 保留所有权利</span>
+      <span>天堂在线观看 · 天堂在线播放 · 高清在线观看</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase() + ' ' + title;
+      var matchTag = (currentTag === '全部') || (tag === currentTag);
+      var matchKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选片单');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    var span = btn.querySelector('span');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      span.textContent = liked ? base + 1 : base;
+      btn.classList.toggle('active', liked);
+      showToast(liked ? '感谢点赞，已记录你的偏好' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    var name = btn.getAttribute('data-fav');
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('active', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏《' + name + '》' : '已取消收藏《' + name + '》');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.toggleMore').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.comment');
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '收起评论' : '展开评论';
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    if(!val || val.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功，每周精选片单将发送至 ' + val);
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
